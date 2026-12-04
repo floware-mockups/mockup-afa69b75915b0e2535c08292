@@ -1,0 +1,347 @@
+{
+  "title": "Gestione delle progressioni economiche",
+  "description": "Gestisci le domande, verifica requisiti e criteri previsti dal contratto applicabile e monitora i differenziali attribuibili per area, con controllo del limite del 50%. I riferimenti contrattuali e i parametri sono configurabili: i dati di esempio sono inventati e non costituiscono interpretazioni normative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "domande-pervenute",
+      "title": "Domande pervenute",
+      "description": "Esamina le istanze ricevute e individua quelle da verificare. I criteri contrattuali applicabili vanno confermati prima di avviare le valutazioni.",
+      "metrics": [
+        {
+          "label": "Domande ricevute",
+          "value": "12"
+        },
+        {
+          "label": "Da verificare",
+          "value": "5"
+        },
+        {
+          "label": "Requisiti da chiarire",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero domanda",
+        "Organizzazione",
+        "Area",
+        "Data ricezione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "DP-2026-001",
+          "Ente Vela",
+          "Operatori",
+          "03/11/2026",
+          "A"
+        ],
+        [
+          "DP-2026-002",
+          "Ente Lumo",
+          "Istruttori",
+          "04/11/2026",
+          "B"
+        ],
+        [
+          "DP-2026-003",
+          "Ente Nubi",
+          "Funzionari",
+          "04/11/2026",
+          "C"
+        ],
+        [
+          "DP-2026-004",
+          "Ente Timo",
+          "Operatori",
+          "05/11/2026",
+          "A"
+        ],
+        [
+          "DP-2026-005",
+          "Ente Riva",
+          "Istruttori",
+          "06/11/2026",
+          "B"
+        ],
+        [
+          "DP-2026-006",
+          "Ente Brina",
+          "Funzionari",
+          "06/11/2026",
+          "C"
+        ],
+        [
+          "DP-2026-007",
+          "Ente Sera",
+          "Operatori esperti",
+          "07/11/2026",
+          "A"
+        ]
+      ],
+      "form": [
+        "Numero domanda",
+        "Organizzazione",
+        "Area",
+        "Data ricezione",
+        "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "verifica-requisiti",
+      "title": "Verifica requisiti",
+      "description": "Registra l'esito della verifica dei requisiti di partecipazione e annota i riferimenti da confermare. Non sono preimpostati criteri normativi non forniti.",
+      "metrics": [
+        {
+          "label": "Verifiche completate",
+          "value": "7"
+        },
+        {
+          "label": "Ammesse",
+          "value": "5"
+        },
+        {
+          "label": "Sospese per chiarimenti",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero domanda",
+        "Area",
+        "Requisito verificato",
+        "Esito",
+        "Nota di verifica"
+      ],
+      "rows": [
+        [
+          "DP-2026-001",
+          "Operatori",
+          "Anzianità richiesta",
+          "Da verificare",
+          "Soglia da confermare"
+        ],
+        [
+          "DP-2026-002",
+          "Istruttori",
+          "Requisito di partecipazione",
+          "Sospeso",
+          "Chiarire documentazione prevista"
+        ],
+        [
+          "DP-2026-003",
+          "Funzionari",
+          "Requisito di partecipazione",
+          "Ammesso",
+          "Verifica completata"
+        ],
+        [
+          "DP-2026-004",
+          "Operatori",
+          "Requisito di partecipazione",
+          "Ammesso",
+          "Verifica completata"
+        ],
+        [
+          "DP-2026-005",
+          "Istruttori",
+          "Requisito di partecipazione",
+          "Non ammesso",
+          "Motivazione da inserire"
+        ],
+        [
+          "DP-2026-006",
+          "Funzionari",
+          "Requisito di partecipazione",
+          "Da verificare",
+          "In attesa di conferma"
+        ],
+        [
+          "DP-2026-007",
+          "Operatori esperti",
+          "Requisito di partecipazione",
+          "Da verificare",
+          "Verificare i criteri applicabili"
+        ]
+      ],
+      "form": [
+        "Numero domanda",
+        "Area",
+        "Requisito verificato",
+        "Esito",
+        "Nota di verifica"
+      ]
+    },
+    {
+      "id": "criteri-valutazione",
+      "title": "Criteri di valutazione",
+      "description": "Raccogli i criteri e i punteggi approvati per l'avviso. Completa i parametri sulla base della disciplina contrattuale applicabile e delle regole dell'ente.",
+      "metrics": [
+        {
+          "label": "Criteri configurati",
+          "value": "2"
+        },
+        {
+          "label": "Criteri da confermare",
+          "value": "2"
+        },
+        {
+          "label": "Domande valutabili",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Criterio",
+        "Fonte o riferimento",
+        "Punteggio massimo",
+        "Stato configurazione",
+        "Nota"
+      ],
+      "rows": [
+        [
+          "Esperienza professionale",
+          "Da confermare",
+          "Da definire",
+          "Da configurare",
+          "Inserire riferimento applicabile"
+        ],
+        [
+          "Formazione pertinente",
+          "Da confermare",
+          "Da definire",
+          "Da configurare",
+          "Inserire criteri e periodo valutabile"
+        ],
+        [
+          "Competenze professionali",
+          "Avviso interno di esempio",
+          "20",
+          "Bozza",
+          "Validare modalità di attribuzione"
+        ],
+        [
+          "Valutazione della performance",
+          "Da confermare",
+          "Da definire",
+          "Da configurare",
+          "Verificare criteri e periodo di riferimento"
+        ],
+        [
+          "Punteggio complessivo",
+          "Regole dell'avviso da definire",
+          "Da definire",
+          "In attesa",
+          "Definire eventuali parità"
+        ],
+        [
+          "Approvazione criteri",
+          "Organo competente da indicare",
+          "Non applicabile",
+          "Da completare",
+          "Confermare prima dell'istruttoria"
+        ]
+      ],
+      "form": [
+        "Criterio",
+        "Fonte o riferimento",
+        "Punteggio massimo",
+        "Stato configurazione",
+        "Nota"
+      ]
+    },
+    {
+      "id": "limiti-per-area",
+      "title": "Limiti per area",
+      "description": "Confronta i differenziali programmati con il limite massimo del 50% per ciascuna area. Verifica capienza e base di calcolo prima di validare i valori.",
+      "metrics": [
+        {
+          "label": "Aree monitorate",
+          "value": "3"
+        },
+        {
+          "label": "Entro il limite",
+          "value": "2"
+        },
+        {
+          "label": "Valori da confermare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Area",
+        "Personale di riferimento",
+        "Differenziali attribuibili",
+        "Percentuale calcolata",
+        "Esito controllo"
+      ],
+      "rows": [
+        [
+          "Operatori",
+          "20",
+          "10",
+          "50%",
+          "Entro limite"
+        ],
+        [
+          "Istruttori",
+          "18",
+          "8",
+          "44,4%",
+          "Entro limite"
+        ],
+        [
+          "Funzionari",
+          "12",
+          "7",
+          "58,3%",
+          "Supera limite"
+        ],
+        [
+          "Operatori esperti",
+          "10",
+          "5",
+          "50%",
+          "Entro limite"
+        ],
+        [
+          "Istruttori esperti",
+          "8",
+          "4",
+          "50%",
+          "Entro limite"
+        ],
+        [
+          "Funzionari esperti",
+          "6",
+          "3",
+          "50%",
+          "Entro limite"
+        ]
+      ],
+      "form": [
+        "Area",
+        "Personale di riferimento",
+        "Differenziali attribuibili",
+        "Percentuale calcolata",
+        "Esito controllo"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "istituzionale"
+  }
+}
